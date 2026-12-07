@@ -1,7 +1,9 @@
-export const AnimatedBorderButton = ({ children }) => {
+export const AnimatedBorderButton = ({ children, ...props }) => {
+  const Tag = props.href ? "a" : "button";
   return (
-    <button
-      className="relative bg-transparent border border-border 
+    <Tag
+      {...props}
+      className="relative inline-block bg-transparent border border-border 
         text-foreground hover:border-primary/50 transition-all 
         duration-1000 focus:outline-none focus-visible:ring-2 
         focus-visible:ring-primary focus-visible:ring-offset-2 
@@ -31,6 +33,6 @@ export const AnimatedBorderButton = ({ children }) => {
       <span className="relative z-10 flex items-center justify-center gap-2">
         {children}
       </span>
-    </button>
+    </Tag>
   );
 };

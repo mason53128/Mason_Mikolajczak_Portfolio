@@ -177,3 +177,28 @@
   backdrop-filter: blur(16px);
   box-shadow: 0 0 20px color-mix(in srgb, #26c4b8 20%, transparent);
 }
+
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
+/* Project card <-> dialog morph */
+::view-transition-group(project) {
+  animation-duration: 0.45s;
+  animation-timing-function: cubic-bezier(0.2, 0.9, 0.2, 1);
+}
+
+::view-transition-old(project),
+::view-transition-new(project) {
+  height: 100%;
+  object-fit: cover;
+  overflow: clip;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}

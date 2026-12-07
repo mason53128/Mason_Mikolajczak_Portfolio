@@ -77,7 +77,7 @@ export const Hero = () => {
                             <br />
                             Solutions with
                             <br />
-                            <span className="font-serif italic font-normal text-white">percision</span>
+                            <span className="font-serif italic font-normal text-white">precision</span>
                         </h1>
                         <p className="text-lg text-muted-foreground max-w-lg animate-fade-in animate-delay-200">
                             Hello! I'm Mason Mikolajczak, a passionate Data Science student dedicated to transforming complex data into actionable insights.
@@ -90,8 +90,8 @@ export const Hero = () => {
 
                     {/*CTA Buttons*/}
                     <div className="flex flex-wrap gap-4 animate-fade-in animate-delay-300">
-                        <Button size="lg">Contact Me<ArrowRight className="w-5 h-5" /></Button>
-                        <AnimatedBorderButton>
+                        <Button href="#contact" size="lg">Contact Me<ArrowRight className="w-5 h-5" /></Button>
+                        <AnimatedBorderButton href="/MasonMikolajczakResume.pdf" download>
                             <Download className="w-5 h-5" />
                             Download CV
                         </AnimatedBorderButton>
@@ -102,7 +102,7 @@ export const Hero = () => {
                         <span className="text-sm text-muted-foreground">Follow me: </span>
                         {[
                             { icon: FaGithub, label: "GitHub", href: "https://github.com/mason53128" },
-                            { icon: FaLinkedin, label: "LinkedIn", href: "https://www.linkedin.com/in/mason-mikolajczak-87172a263/" },
+                            { icon: FaLinkedin, label: "LinkedIn", href: "https://www.linkedin.com/in/mason-mikolajczak/" },
                             { icon: FaInstagram, label: "Instagram", href: "https://www.instagram.com/the_mase1/" }
                         ].map((social, idx) => (
                             <a key={idx} href={social.href} aria-label={social.label} className="p-2 rounded-full glass hover:bg-primary/10 hover:text-primary transition-all duration-300">

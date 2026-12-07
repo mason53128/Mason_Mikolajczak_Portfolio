@@ -6,7 +6,7 @@ const navLinks = [
     { href: "#about", label: "About" },
     { href: "#projects", label: "Projects" },
     { href: "#experience", label: "Experience" },
-    { href: "#testimonials", label: "Testimonials" },
+    { href: "#contact", label: "Contact" },
 ];
 
 export const Navbar = () => {
@@ -46,7 +46,7 @@ export const Navbar = () => {
                 </div>
 
                 <div className="hidden md:block">
-                    <Button size="sm">Contact Me</Button>
+                    <Button href="#contact" size="sm">Contact Me</Button>
                 </div>
 
                 <button
@@ -70,7 +70,7 @@ export const Navbar = () => {
                                 </a>
                             ))}
 
-                            <Button onClick = {() => setIsMobileMenuOpen(false)} size="sm">Contact Me</Button>
+                            <Button href="#contact" onClick = {() => setIsMobileMenuOpen(false)} size="sm">Contact Me</Button>
                         </div>
                     </div>
                 )}

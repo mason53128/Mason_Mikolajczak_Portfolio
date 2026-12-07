@@ -45,7 +45,7 @@ export const About = () => {
 
                 <div className = "space-y-4 text-muted-foreground animate-fade-in animate-delay-200">
                     <p>
-                        Hello! My name is Mason Mikolajczak and as of May 2027, I will have graduated from the University of Wisconsin-Madison 
+                        As of May 2027, I will have graduated from the University of Wisconsin-Madison 
                         with a BS in Data Science and a minor in Computer Science. I have always had a curiosity of how code and data can be used 
                         to create and tell stories. 
                     </p>
