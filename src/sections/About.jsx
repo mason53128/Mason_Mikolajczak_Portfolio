@@ -46,11 +46,11 @@ export const About = () => {
                 <div className = "space-y-4 text-muted-foreground animate-fade-in animate-delay-200">
                     <p>
                         As of May 2027, I will have graduated from the University of Wisconsin-Madison 
-                        with a BS in Data Science and a minor in Computer Science. I have always had a curiosity of how code and data can be used 
+                        with a BS in Data Science and a minor in Computer Science. I have always had a curiosity of how code and how data can be used 
                         to create and tell stories. 
                     </p>
                     <p>
-                        From 6th grade all the way until junior year of college, I have tailored my skills towards computer science. I have skills with languages
+                        Starting from 6th grade all the way until junior year of college, I have tailored my skills towards computer science. I have skills with languages
                         such as Java, C#, and C. These skills among others I think would prepare me for a software engineering role. However, after my first semester
                         in my junior year, I decided to pursue data science, as I enjoyed being able to take numbers and tell a story with them. In addition, I felt like
                         it stimulated the problem-solving part of my brain more than what I was doing with my Computer Science major. So with that, I have skills in R, Python, and SQL 
