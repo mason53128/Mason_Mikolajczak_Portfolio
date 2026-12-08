@@ -4,34 +4,71 @@
     "description": "From the Combine to Sundays: do Scouting Combine drills predict how fast a wide receiver plays in NFL games?\nOn a team of four, I analyzed 10 Hz NFL Next Gen Stats tracking data (about 2 GB) for 107 wide receivers.\nWe engineered speed features from raw tracking and validated linear regression models with leave-one-out cross-validation, a held-out draft class and a 500-resample bootstrap.\nSensor peak speed explained 1.5x more variation in game speed than the official 40-yard dash (CV R² 0.32 vs. 0.20).\nShared through a Kaggle writeup and presentation, and earned full marks as the final project for Advanced Sports Analytics.",
     "date": "2026-12",
     "end": "present",
-    "tags": ["Sports Analytics", "R", "tidyverse", "data.table", "ggplot2", "Quarto"],
+    "tags": [
+      "Sports Analytics",
+      "R",
+      "tidyverse",
+      "data.table",
+      "ggplot2",
+      "Quarto"
+    ],
     "media": "/projects/nfl-big-data-bowl-2027.png",
-    "links": [{ "label": "GitHub", "url": "https://github.com/mason53128/NFL_Big_Data_Bowl_2027" }]
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/mason53128/NFL_Big_Data_Bowl_2027"
+      }
+    ]
   },
   {
     "title": "Portfolio",
     "description": "The website you are looking at. A personal portfolio built with React, Vite, and Tailwind CSS to share my projects, experience, and education.",
     "date": "2026-10",
     "end": "present",
-    "tags": ["Web Development", "React", "Tailwind CSS", "JavaScript"],
+    "tags": [
+      "Web Development",
+      "React",
+      "Tailwind CSS",
+      "JavaScript"
+    ],
     "media": "/projects/portfolio.png",
-    "links": [{ "label": "GitHub", "url": "https://github.com/mason53128/Mason_Mikolajczak_Portfolio" }]
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/mason53128/Mason_Mikolajczak_Portfolio"
+      }
+    ]
   },
   {
     "title": "Global Mental Health Explorer",
     "description": "An interactive web dashboard built with R and Shiny to visualize and analyze about 100,000 rows of global mental health prevalence data from the IHME dataset.\nA dual-map interface built with Leaflet and sf lets users compare disorder prevalence side by side across custom year ranges.\nInternational location data was standardized with dplyr and stringr to match rnaturalearth map polygons.\nRendering was sped up by pre-processing dataset filters at startup and using leafletProxy to redraw polygons without reloading the base map.",
     "date": "2026-07",
     "end": "2026-08",
-    "tags": ["Data Visualization", "R", "Shiny", "Leaflet"],
+    "tags": [
+      "Data Visualization",
+      "R",
+      "Shiny",
+      "Leaflet"
+    ],
     "media": "/projects/mental-health-explorer.png",
-    "links": [{ "label": "LinkedIn", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7498065843595968512/" }]
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7498065843595968512/"
+      }
+    ]
   },
   {
     "title": "Discord Bot",
     "description": "A Discord bot built and deployed with the Python library Discord.py.\nIt stores user birthdays in JSON and sends automated birthday notifications through scheduled tasks.\nA meme API delivers random memes on command.\nThe bot runs on a persistent server so it is available 24/7.",
     "date": "2025-12",
     "end": "present",
-    "tags": ["Bot", "Python", "Discord.py", "JSON"],
+    "tags": [
+      "Bot",
+      "Python",
+      "Discord.py",
+      "JSON"
+    ],
     "media": "/projects/hahabot.png",
     "links": []
   },
@@ -40,8 +77,35 @@
     "description": "A social media web application built and deployed with the MERN stack (MongoDB, Express.js, React, Node.js).\nClerk handles secure sign-up, sign-in, and profile management.\nInngest runs background jobs and scheduled tasks.\nImageKit handles image storage and delivery for fast, high-quality media.",
     "date": "2025-08",
     "end": "2025-10",
-    "tags": ["Web App", "React", "Node.js", "MongoDB", "Express.js"],
+    "tags": [
+      "Web App",
+      "React",
+      "Node.js",
+      "MongoDB",
+      "Express.js"
+    ],
     "media": "",
     "links": []
+  },
+  {
+    "title": "Was the Knicks Championship a Fluke?",
+    "description": "We simulated the 2025-26 NBA season 100,000 times to find out whether the Knicks' title was a fluke.\nWe built two Bradley-Terry models, one with fixed team strengths and one that updates with recent scoring and defense.\nEach picked about 78% of winners on held-out games, compared with about 60% from home court alone.\nThe Knicks won the title in only 3.2% to 6.6% of simulations: a long shot, but not a fluke.",
+    "date": "2026-10",
+    "end": "",
+    "tags": [
+      "Sports Analytics",
+      "R",
+      "Simulation",
+      "Bradley-Terry Model",
+      "ggplot2",
+      "Quarto"
+    ],
+    "media": "/projects/knicks-anomaly.png",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/mason53128/STAT441_project2"
+      }
+    ]
   }
 ]

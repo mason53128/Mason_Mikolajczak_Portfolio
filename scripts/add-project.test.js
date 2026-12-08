@@ -18,14 +18,14 @@ test("add-project saves the answers and copies the media", () => {
     writeFileSync(join(root, "shot.PNG"), "x");
 
     const answers = [
-        "My App!", "Line one", "Line two", "", "bad", "2026-01", "Present", "Python, , R",
+        "My App!", "Line one", "", "Line two", "", "", "bad", "2026-01", "Present", "Python, , R",
         `"${join(root, "shot.PNG")}"`, "javascript:alert(1)", "https://github.com/a/b", "", "",
     ];
     execFileSync(process.execPath, [join(root, "scripts/add-project.js")], { input: answers.join("\n") + "\n" });
 
     assert.deepStrictEqual(JSON.parse(readFileSync(join(root, "src/data/projects.json"), "utf8")), [{
         title: "My App!",
-        description: "Line one\nLine two",
+        description: "Line one\n\nLine two",
         date: "2026-01",
         end: "present",
         tags: ["Python", "R"],

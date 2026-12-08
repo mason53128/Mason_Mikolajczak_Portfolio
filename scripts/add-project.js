@@ -43,13 +43,11 @@ const title = await askValid("Project name: ", (value) => {
     if (projects.some((project) => slugify(project.title) === slugify(value))) return "That project already exists.";
 });
 
-console.log("Description (press Enter on an empty line when done):");
+console.log("Description (paste or type, then press Enter on two empty lines when done):");
 const description = [];
-for (;;) {
-    const line = await ask("> ");
-    if (line) description.push(line);
-    else if (description.length) break;
-}
+// Two empty lines, so pasted text with blank lines between paragraphs stays in the description.
+do description.push(await ask("> "));
+while (!description.join("") || description.slice(-2).join(""));
 
 const now = new Date();
 const thisMonth = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}`;
@@ -99,6 +97,6 @@ if (source) {
     media = `/projects/${name}`;
 }
 
-projects.push({ title, description: description.join("\n"), date, end, tags: [...new Set(tags)], media, links });
+projects.push({ title, description: description.join("\n").trim(), date, end, tags: [...new Set(tags)], media, links });
 writeFileSync(dataFile, JSON.stringify(projects, null, 2) + "\n");
 console.log(`\nAdded "${title}". Commit and push to publish it.`);
